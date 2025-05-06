@@ -1,25 +1,25 @@
 ### Algorithms & Methods Glossary
 
-| Algorithm / Method | Brief Explanation |
-|--------------------|-------------------|
-| **Hough Transform** | Identifies straight or curved lines by transforming points in image space into a parameter space where features become peaks. Resistant to noise and gaps. |
-| **Edge Following as Graph Searching (EFGS)** | Traces connected edge pixels to form continuous lines before applying further analysis (often used before Hough Transform). |
-| **Line Segment Tracking Algorithm (STA)** | Follows pixel brightness and continuity across multiple directions to extract connected line segments automatically. |
-| **Tensor Voting** | Infers salient features like curves and junctions by propagating orientation information through a voting field, useful for detecting perceptual lineaments. |
-| **PCI Geomatica LINE module** | Proprietary tool using edge detection, curve fitting, and segment linking to extract lineaments. Parameters control sensitivity and linking criteria. |
-| **Spectral Analysis (FFT)** | Converts spatial data into frequency space to analyze patterns like orientation and periodicity of features (e.g., lineament density). |
-| **LINDA (LINeament Detection and Analysis)** | Automated tool integrating STA, line grouping, Bézier smoothing, and fault geometry estimation (strike, dip, and type). |
-| **PCA (Principal Component Analysis)** | Reduces data dimensionality and enhances important features by combining image bands into uncorrelated principal components. |
-| **Directional Filtering** | Applies filters that highlight features in specific orientations, improving edge detection for linear features. |
-| **Sobel Filtering** | A gradient-based edge detection technique emphasizing areas with high spatial intensity change. |
-| **GLCM (Grey Level Co-occurrence Matrix)** | Texture analysis method computing second-order statistics (e.g., contrast, entropy) from image grayscale values to characterize patterns such as lineaments. |
-| **CNN (Convolutional Neural Network)** | A deep learning method that automatically detects spatial patterns/features through multiple convolutional layers, used here for fault/lineament detection. |
-| **U-Net** | A CNN architecture specifically designed for image segmentation tasks. Effective for detecting continuous features like lineaments in complex imagery. |
-| **Topographic Position Index (TPI)** | A morphometric measure that identifies landform positions relative to surrounding terrain, useful for lineament extraction. |
+| Algorithm / Method | Brief Explanation |Wiki Link|
+|--------------------|-------------------|---------|
+| **Hough Transform** | Identifies straight or curved lines by transforming points in image space into a parameter space where features become peaks. Resistant to noise and gaps. |[Wiki](https://en.wikipedia.org/wiki/Hough_transform)|
+| **Edge Following as Graph Searching (EFGS)** | Traces connected edge pixels to form continuous lines before applying further analysis (often used before Hough Transform). |???|
+| **Line Segment Tracking Algorithm (STA)** | Follows pixel brightness and continuity across multiple directions to extract connected line segments automatically. |???|
+| **Tensor Voting** | Infers salient features like curves and junctions by propagating orientation information through a voting field, useful for detecting perceptual lineaments. |????|
+| **PCI Geomatica LINE module** | Proprietary tool using edge detection, curve fitting, and segment linking to extract lineaments. Parameters control sensitivity and linking criteria. |????|
+| **Spectral Analysis (FFT)** | Converts spatial data into frequency space to analyze patterns like orientation and periodicity of features (e.g., lineament density). |????|
+| **LINDA (LINeament Detection and Analysis)** | Automated tool integrating STA, line grouping, Bézier smoothing, and fault geometry estimation (strike, dip, and type). |[Wiki]()|
+| **PCA (Principal Component Analysis)** | Reduces data dimensionality and enhances important features by combining image bands into uncorrelated principal components. |[Wiki]()|
+| **Directional Filtering** | Applies filters that highlight features in specific orientations, improving edge detection for linear features. |[Wiki]()|
+| **Sobel Filtering** | A gradient-based edge detection technique emphasizing areas with high spatial intensity change. |[Wiki]()|
+| **GLCM (Grey Level Co-occurrence Matrix)** | Texture analysis method computing second-order statistics (e.g., contrast, entropy) from image grayscale values to characterize patterns such as lineaments. |[Wiki]()|
+| **CNN (Convolutional Neural Network)** | A deep learning method that automatically detects spatial patterns/features through multiple convolutional layers, used here for fault/lineament detection. |[Wiki]()|
+| **U-Net** | A CNN architecture specifically designed for image segmentation tasks. Effective for detecting continuous features like lineaments in complex imagery. |[Wiki]()|
+| **Topographic Position Index (TPI)** | A morphometric measure that identifies landform positions relative to surrounding terrain, useful for lineament extraction. |[Wiki]()|
 | **Multidirectional Hillshade** | Combines hillshade images from multiple illumination azimuths to highlight linear features in all orientations. |
-| **GLCM Texture Metrics** | Includes measures like contrast, correlation, and entropy that describe image texture for feature extraction, especially structural features in remote sensing. |
-| **Adaptive Tilt Multi-Directional Shading (ATMDS)** | Enhances terrain features using variable illumination from multiple directions, improves morphotectonic feature detection. |
-| **Segment Tracing Algorithm (STA)** | Detects line segments by tracing the most continuous and longest edges in an image, foundational to automated lineament detection. |
+| **GLCM Texture Metrics** | Includes measures like contrast, correlation, and entropy that describe image texture for feature extraction, especially structural features in remote sensing. |[Wiki]()|
+| **Adaptive Tilt Multi-Directional Shading (ATMDS)** | Enhances terrain features using variable illumination from multiple directions, improves morphotectonic feature detection. |[Wiki]()|
+| **Segment Tracing Algorithm (STA)** | Detects line segments by tracing the most continuous and longest edges in an image, foundational to automated lineament detection. |[Wiki]()|
 
 ### Pre- & Post-Processing Methods Glossary
 
